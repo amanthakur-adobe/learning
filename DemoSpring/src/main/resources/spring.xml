@@ -1,0 +1,28 @@
+
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="dev" class="com.adobe.Dev" autowire="byType">
+        <!-- Setter Injection for primitive variable -->
+        <!--<property name="age" value="12"></property>-->
+
+        <!-- Setter Injection for reference variable -->
+        <!--<property name="laptop" ref="lap1"></property>-->
+
+        <!-- Constructor Injection for primitive variable-->
+        <!--<constructor-arg value="14" />-->
+
+        <!--Autowiring for com-->
+        <!--<property name="com" ref="lap1"/>-->
+    </bean>
+
+    <bean id="com" class="com.adobe.Laptop" primary="true">
+    </bean>
+
+    <bean id="com1" class="com.adobe.Desktop">
+    </bean>
+
+</beans>
